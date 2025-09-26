@@ -1,0 +1,50 @@
+{
+  "name": "shadeconnector-cli",
+  "version": "0.1.0",
+  "description": "Toolkit and CLI to control ShadeConnector blinds via cloud REST and LAN multicast APIs.",
+  "main": "src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "docs",
+    "README.md"
+  ],
+  "exports": {
+    ".": "./src/index.js",
+    "./node": "./src/node.js",
+    "./cli": "./bin/connector.js"
+  },
+  "browser": {
+    "./src/lan.js": false,
+    "./src/config.js": false,
+    "./src/node.js": "./src/index.js"
+  },
+  "bin": {
+    "shadeconnector": "bin/connector.js"
+  },
+  "scripts": {
+    "start": "node bin/connector.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "shadeconnector",
+    "blinds",
+    "cli",
+    "automation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pho3nixHun/shadeconnector-cli.git"
+  },
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "axios": "^1.6.8",
+    "bcryptjs": "^2.4.3",
+    "commander": "^11.1.0",
+    "crypto-js": "^4.2.0"
+  }
+}
